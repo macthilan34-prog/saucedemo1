@@ -1,0 +1,215 @@
+<html>
+<head>
+<title>TestNG:  Cucumber Tests</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Cucumber Tests</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>27/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Fri Apr 03 11:37:28 ICT 2026</td>
+</tr>
+<tr><td>Total time:</td><td>58 seconds (58177 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.saucedemo.cucumber.CucumberRunner.runScenario()'><b>runScenario</b><br>Test class: com.saucedemo.cucumber.CucumberRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Pressing Enter on password field submits the login form", "SauceDemo Login Page"</td>
+<td></td>
+<td>1</td>
+<td>com.saucedemo.cucumber.CucumberRunner@3c9754d8</td></tr>
+<tr>
+<td title='com.saucedemo.cucumber.CucumberRunner.runScenario()'><b>runScenario</b><br>Test class: com.saucedemo.cucumber.CucumberRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Login button is visible on the page", "SauceDemo Login Page"</td>
+<td></td>
+<td>2</td>
+<td>com.saucedemo.cucumber.CucumberRunner@3c9754d8</td></tr>
+<tr>
+<td title='com.saucedemo.cucumber.CucumberRunner.runScenario()'><b>runScenario</b><br>Test class: com.saucedemo.cucumber.CucumberRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Successful login with valid user", "SauceDemo Login Page"</td>
+<td></td>
+<td>2</td>
+<td>com.saucedemo.cucumber.CucumberRunner@3c9754d8</td></tr>
+<tr>
+<td title='com.saucedemo.cucumber.CucumberRunner.runScenario()'><b>runScenario</b><br>Test class: com.saucedemo.cucumber.CucumberRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Successful login with valid user", "SauceDemo Login Page"</td>
+<td></td>
+<td>1</td>
+<td>com.saucedemo.cucumber.CucumberRunner@3c9754d8</td></tr>
+<tr>
+<td title='com.saucedemo.cucumber.CucumberRunner.runScenario()'><b>runScenario</b><br>Test class: com.saucedemo.cucumber.CucumberRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "XSS payload in password is not executed", "SauceDemo Login Page"</td>
+<td></td>
+<td>1</td>
+<td>com.saucedemo.cucumber.CucumberRunner@3c9754d8</td></tr>
+<tr>
+<td title='com.saucedemo.cucumber.CucumberRunner.runScenario()'><b>runScenario</b><br>Test class: com.saucedemo.cucumber.CucumberRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Credentials section is visible on the page", "SauceDemo Login Page"</td>
+<td></td>
+<td>1</td>
+<td>com.saucedemo.cucumber.CucumberRunner@3c9754d8</td></tr>
+<tr>
+<td title='com.saucedemo.cucumber.CucumberRunner.runScenario()'><b>runScenario</b><br>Test class: com.saucedemo.cucumber.CucumberRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Login fails with both fields empty", "SauceDemo Login Page"</td>
+<td></td>
+<td>1</td>
+<td>com.saucedemo.cucumber.CucumberRunner@3c9754d8</td></tr>
+<tr>
+<td title='com.saucedemo.cucumber.CucumberRunner.runScenario()'><b>runScenario</b><br>Test class: com.saucedemo.cucumber.CucumberRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Case-sensitive username must match exactly", "SauceDemo Login Page"</td>
+<td></td>
+<td>2</td>
+<td>com.saucedemo.cucumber.CucumberRunner@3c9754d8</td></tr>
+<tr>
+<td title='com.saucedemo.cucumber.CucumberRunner.runScenario()'><b>runScenario</b><br>Test class: com.saucedemo.cucumber.CucumberRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "XSS payload in username is not executed", "SauceDemo Login Page"</td>
+<td></td>
+<td>1</td>
+<td>com.saucedemo.cucumber.CucumberRunner@3c9754d8</td></tr>
+<tr>
+<td title='com.saucedemo.cucumber.CucumberRunner.runScenario()'><b>runScenario</b><br>Test class: com.saucedemo.cucumber.CucumberRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "SQL injection payload is treated as literal string", "SauceDemo Login Page"</td>
+<td></td>
+<td>1</td>
+<td>com.saucedemo.cucumber.CucumberRunner@3c9754d8</td></tr>
+<tr>
+<td title='com.saucedemo.cucumber.CucumberRunner.runScenario()'><b>runScenario</b><br>Test class: com.saucedemo.cucumber.CucumberRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Login fails with wrong password", "SauceDemo Login Page"</td>
+<td></td>
+<td>2</td>
+<td>com.saucedemo.cucumber.CucumberRunner@3c9754d8</td></tr>
+<tr>
+<td title='com.saucedemo.cucumber.CucumberRunner.runScenario()'><b>runScenario</b><br>Test class: com.saucedemo.cucumber.CucumberRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Logout clears the session", "SauceDemo Login Page"</td>
+<td></td>
+<td>1</td>
+<td>com.saucedemo.cucumber.CucumberRunner@3c9754d8</td></tr>
+<tr>
+<td title='com.saucedemo.cucumber.CucumberRunner.runScenario()'><b>runScenario</b><br>Test class: com.saucedemo.cucumber.CucumberRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Login fails with empty username", "SauceDemo Login Page"</td>
+<td></td>
+<td>2</td>
+<td>com.saucedemo.cucumber.CucumberRunner@3c9754d8</td></tr>
+<tr>
+<td title='com.saucedemo.cucumber.CucumberRunner.runScenario()'><b>runScenario</b><br>Test class: com.saucedemo.cucumber.CucumberRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Mixed-case username fails authentication", "SauceDemo Login Page"</td>
+<td></td>
+<td>1</td>
+<td>com.saucedemo.cucumber.CucumberRunner@3c9754d8</td></tr>
+<tr>
+<td title='com.saucedemo.cucumber.CucumberRunner.runScenario()'><b>runScenario</b><br>Test class: com.saucedemo.cucumber.CucumberRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Login fails with empty password", "SauceDemo Login Page"</td>
+<td></td>
+<td>2</td>
+<td>com.saucedemo.cucumber.CucumberRunner@3c9754d8</td></tr>
+<tr>
+<td title='com.saucedemo.cucumber.CucumberRunner.runScenario()'><b>runScenario</b><br>Test class: com.saucedemo.cucumber.CucumberRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Error dismiss button is visible when error appears", "SauceDemo Login Page"</td>
+<td></td>
+<td>1</td>
+<td>com.saucedemo.cucumber.CucumberRunner@3c9754d8</td></tr>
+<tr>
+<td title='com.saucedemo.cucumber.CucumberRunner.runScenario()'><b>runScenario</b><br>Test class: com.saucedemo.cucumber.CucumberRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Page title is "Swag Labs"", "SauceDemo Login Page"</td>
+<td></td>
+<td>1</td>
+<td>com.saucedemo.cucumber.CucumberRunner@3c9754d8</td></tr>
+<tr>
+<td title='com.saucedemo.cucumber.CucumberRunner.runScenario()'><b>runScenario</b><br>Test class: com.saucedemo.cucumber.CucumberRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Successful login with valid user", "SauceDemo Login Page"</td>
+<td></td>
+<td>7</td>
+<td>com.saucedemo.cucumber.CucumberRunner@3c9754d8</td></tr>
+<tr>
+<td title='com.saucedemo.cucumber.CucumberRunner.runScenario()'><b>runScenario</b><br>Test class: com.saucedemo.cucumber.CucumberRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Leading space in username fails authentication", "SauceDemo Login Page"</td>
+<td></td>
+<td>1</td>
+<td>com.saucedemo.cucumber.CucumberRunner@3c9754d8</td></tr>
+<tr>
+<td title='com.saucedemo.cucumber.CucumberRunner.runScenario()'><b>runScenario</b><br>Test class: com.saucedemo.cucumber.CucumberRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Error persists after navigating away and returning", "SauceDemo Login Page"</td>
+<td></td>
+<td>2</td>
+<td>com.saucedemo.cucumber.CucumberRunner@3c9754d8</td></tr>
+<tr>
+<td title='com.saucedemo.cucumber.CucumberRunner.runScenario()'><b>runScenario</b><br>Test class: com.saucedemo.cucumber.CucumberRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Successful login with valid user", "SauceDemo Login Page"</td>
+<td></td>
+<td>2</td>
+<td>com.saucedemo.cucumber.CucumberRunner@3c9754d8</td></tr>
+<tr>
+<td title='com.saucedemo.cucumber.CucumberRunner.runScenario()'><b>runScenario</b><br>Test class: com.saucedemo.cucumber.CucumberRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Successful login with valid user", "SauceDemo Login Page"</td>
+<td></td>
+<td>2</td>
+<td>com.saucedemo.cucumber.CucumberRunner@3c9754d8</td></tr>
+<tr>
+<td title='com.saucedemo.cucumber.CucumberRunner.runScenario()'><b>runScenario</b><br>Test class: com.saucedemo.cucumber.CucumberRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Login fails with non-existent user", "SauceDemo Login Page"</td>
+<td></td>
+<td>1</td>
+<td>com.saucedemo.cucumber.CucumberRunner@3c9754d8</td></tr>
+<tr>
+<td title='com.saucedemo.cucumber.CucumberRunner.runScenario()'><b>runScenario</b><br>Test class: com.saucedemo.cucumber.CucumberRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Direct access to inventory without login redirects to login", "SauceDemo Login Page"</td>
+<td></td>
+<td>1</td>
+<td>com.saucedemo.cucumber.CucumberRunner@3c9754d8</td></tr>
+<tr>
+<td title='com.saucedemo.cucumber.CucumberRunner.runScenario()'><b>runScenario</b><br>Test class: com.saucedemo.cucumber.CucumberRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Login fails for locked-out user", "SauceDemo Login Page"</td>
+<td></td>
+<td>1</td>
+<td>com.saucedemo.cucumber.CucumberRunner@3c9754d8</td></tr>
+<tr>
+<td title='com.saucedemo.cucumber.CucumberRunner.runScenario()'><b>runScenario</b><br>Test class: com.saucedemo.cucumber.CucumberRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Error persists after page reload", "SauceDemo Login Page"</td>
+<td></td>
+<td>2</td>
+<td>com.saucedemo.cucumber.CucumberRunner@3c9754d8</td></tr>
+<tr>
+<td title='com.saucedemo.cucumber.CucumberRunner.runScenario()'><b>runScenario</b><br>Test class: com.saucedemo.cucumber.CucumberRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Trailing space in username fails authentication", "SauceDemo Login Page"</td>
+<td></td>
+<td>2</td>
+<td>com.saucedemo.cucumber.CucumberRunner@3c9754d8</td></tr>
+</table><p>
+</body>
+</html>

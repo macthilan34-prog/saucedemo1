@@ -1,0 +1,16 @@
+/home/hirosume/Documents/repo/saucedemo.com/src/test/java/com/saucedemo/DebugLogout.java
+/home/hirosume/Documents/repo/saucedemo.com/src/test/java/com/saucedemo/DebugRefresh.java
+/home/hirosume/Documents/repo/saucedemo.com/src/test/java/com/saucedemo/DebugTest.java
+/home/hirosume/Documents/repo/saucedemo.com/src/test/java/com/saucedemo/base/BaseTest.java
+/home/hirosume/Documents/repo/saucedemo.com/src/test/java/com/saucedemo/base/ScreenshotListener.java
+/home/hirosume/Documents/repo/saucedemo.com/src/test/java/com/saucedemo/cucumber/CucumberRunner.java
+/home/hirosume/Documents/repo/saucedemo.com/src/test/java/com/saucedemo/cucumber/Hooks.java
+/home/hirosume/Documents/repo/saucedemo.com/src/test/java/com/saucedemo/cucumber/LoginStepDefs.java
+/home/hirosume/Documents/repo/saucedemo.com/src/test/java/com/saucedemo/login/EdgeCaseTests.java
+/home/hirosume/Documents/repo/saucedemo.com/src/test/java/com/saucedemo/login/InteractionTests.java
+/home/hirosume/Documents/repo/saucedemo.com/src/test/java/com/saucedemo/login/InvalidLoginTests.java
+/home/hirosume/Documents/repo/saucedemo.com/src/test/java/com/saucedemo/login/SessionTests.java
+/home/hirosume/Documents/repo/saucedemo.com/src/test/java/com/saucedemo/login/UITests.java
+/home/hirosume/Documents/repo/saucedemo.com/src/test/java/com/saucedemo/login/ValidLoginTests.java
+/home/hirosume/Documents/repo/saucedemo.com/src/test/java/com/saucedemo/pages/LoginPage.java
+/home/hirosume/Documents/repo/saucedemo.com/src/test/java/com/saucedemo/utils/Config.java

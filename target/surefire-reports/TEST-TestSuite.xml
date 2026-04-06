@@ -1,0 +1,601 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="TestSuite" time="58.389" tests="27" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="17"/>
+    <property name="webdriver.chrome.driver" value="/home/hirosume/.cache/selenium/chromedriver/linux64/146.0.7680.165/chromedriver"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/home/hirosume/Documents/repo/saucedemo.com/target/test-classes:/home/hirosume/Documents/repo/saucedemo.com/target/classes:/home/hirosume/.m2/repository/org/seleniumhq/selenium/selenium-java/4.27.0/selenium-java-4.27.0.jar:/home/hirosume/.m2/repository/org/seleniumhq/selenium/selenium-api/4.27.0/selenium-api-4.27.0.jar:/home/hirosume/.m2/repository/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar:/home/hirosume/.m2/repository/org/seleniumhq/selenium/selenium-chrome-driver/4.27.0/selenium-chrome-driver-4.27.0.jar:/home/hirosume/.m2/repository/com/google/auto/service/auto-service-annotations/1.1.1/auto-service-annotations-1.1.1.jar:/home/hirosume/.m2/repository/org/seleniumhq/selenium/selenium-chromium-driver/4.27.0/selenium-chromium-driver-4.27.0.jar:/home/hirosume/.m2/repository/org/seleniumhq/selenium/selenium-json/4.27.0/selenium-json-4.27.0.jar:/home/hirosume/.m2/repository/org/seleniumhq/selenium/selenium-manager/4.27.0/selenium-manager-4.27.0.jar:/home/hirosume/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v129/4.27.0/selenium-devtools-v129-4.27.0.jar:/home/hirosume/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v130/4.27.0/selenium-devtools-v130-4.27.0.jar:/home/hirosume/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v131/4.27.0/selenium-devtools-v131-4.27.0.jar:/home/hirosume/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v85/4.27.0/selenium-devtools-v85-4.27.0.jar:/home/hirosume/.m2/repository/org/seleniumhq/selenium/selenium-edge-driver/4.27.0/selenium-edge-driver-4.27.0.jar:/home/hirosume/.m2/repository/org/seleniumhq/selenium/selenium-firefox-driver/4.27.0/selenium-firefox-driver-4.27.0.jar:/home/hirosume/.m2/repository/org/seleniumhq/selenium/selenium-http/4.27.0/selenium-http-4.27.0.jar:/home/hirosume/.m2/repository/dev/failsafe/failsafe/3.3.2/failsafe-3.3.2.jar:/home/hirosume/.m2/repository/org/seleniumhq/selenium/selenium-ie-driver/4.27.0/selenium-ie-driver-4.27.0.jar:/home/hirosume/.m2/repository/org/seleniumhq/selenium/selenium-remote-driver/4.27.0/selenium-remote-driver-4.27.0.jar:/home/hirosume/.m2/repository/com/google/guava/guava/33.3.1-jre/guava-33.3.1-jre.jar:/home/hirosume/.m2/repository/com/google/guava/failureaccess/1.0.2/failureaccess-1.0.2.jar:/home/hirosume/.m2/repository/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/home/hirosume/.m2/repository/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar:/home/hirosume/.m2/repository/org/checkerframework/checker-qual/3.43.0/checker-qual-3.43.0.jar:/home/hirosume/.m2/repository/com/google/j2objc/j2objc-annotations/3.0.0/j2objc-annotations-3.0.0.jar:/home/hirosume/.m2/repository/io/opentelemetry/semconv/opentelemetry-semconv/1.25.0-alpha/opentelemetry-semconv-1.25.0-alpha.jar:/home/hirosume/.m2/repository/io/opentelemetry/opentelemetry-api/1.44.1/opentelemetry-api-1.44.1.jar:/home/hirosume/.m2/repository/io/opentelemetry/opentelemetry-context/1.44.1/opentelemetry-context-1.44.1.jar:/home/hirosume/.m2/repository/io/opentelemetry/opentelemetry-exporter-logging/1.44.1/opentelemetry-exporter-logging-1.44.1.jar:/home/hirosume/.m2/repository/io/opentelemetry/opentelemetry-sdk-common/1.44.1/opentelemetry-sdk-common-1.44.1.jar:/home/hirosume/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure-spi/1.44.1/opentelemetry-sdk-extension-autoconfigure-spi-1.44.1.jar:/home/hirosume/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure/1.44.1/opentelemetry-sdk-extension-autoconfigure-1.44.1.jar:/home/hirosume/.m2/repository/io/opentelemetry/opentelemetry-api-incubator/1.44.1-alpha/opentelemetry-api-incubator-1.44.1-alpha.jar:/home/hirosume/.m2/repository/io/opentelemetry/opentelemetry-sdk-trace/1.44.1/opentelemetry-sdk-trace-1.44.1.jar:/home/hirosume/.m2/repository/io/opentelemetry/opentelemetry-sdk/1.44.1/opentelemetry-sdk-1.44.1.jar:/home/hirosume/.m2/repository/io/opentelemetry/opentelemetry-sdk-metrics/1.44.1/opentelemetry-sdk-metrics-1.44.1.jar:/home/hirosume/.m2/repository/io/opentelemetry/opentelemetry-sdk-logs/1.44.1/opentelemetry-sdk-logs-1.44.1.jar:/home/hirosume/.m2/repository/net/bytebuddy/byte-buddy/1.15.10/byte-buddy-1.15.10.jar:/home/hirosume/.m2/repository/org/seleniumhq/selenium/selenium-os/4.27.0/selenium-os-4.27.0.jar:/home/hirosume/.m2/repository/org/apache/commons/commons-exec/1.4.0/commons-exec-1.4.0.jar:/home/hirosume/.m2/repository/org/seleniumhq/selenium/selenium-safari-driver/4.27.0/selenium-safari-driver-4.27.0.jar:/home/hirosume/.m2/repository/org/seleniumhq/selenium/selenium-support/4.27.0/selenium-support-4.27.0.jar:/home/hirosume/.m2/repository/io/github/bonigarcia/webdrivermanager/5.9.2/webdrivermanager-5.9.2.jar:/home/hirosume/.m2/repository/com/google/code/gson/gson/2.11.0/gson-2.11.0.jar:/home/hirosume/.m2/repository/com/google/errorprone/error_prone_annotations/2.27.0/error_prone_annotations-2.27.0.jar:/home/hirosume/.m2/repository/com/github/docker-java/docker-java/3.4.0/docker-java-3.4.0.jar:/home/hirosume/.m2/repository/com/github/docker-java/docker-java-core/3.4.0/docker-java-core-3.4.0.jar:/home/hirosume/.m2/repository/com/github/docker-java/docker-java-api/3.4.0/docker-java-api-3.4.0.jar:/home/hirosume/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.10.3/jackson-annotations-2.10.3.jar:/home/hirosume/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.10.3/jackson-databind-2.10.3.jar:/home/hirosume/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.10.3/jackson-core-2.10.3.jar:/home/hirosume/.m2/repository/org/slf4j/jcl-over-slf4j/1.7.30/jcl-over-slf4j-1.7.30.jar:/home/hirosume/.m2/repository/com/github/docker-java/docker-java-transport-httpclient5/3.4.0/docker-java-transport-httpclient5-3.4.0.jar:/home/hirosume/.m2/repository/com/github/docker-java/docker-java-transport/3.4.0/docker-java-transport-3.4.0.jar:/home/hirosume/.m2/repository/net/java/dev/jna/jna/5.13.0/jna-5.13.0.jar:/home/hirosume/.m2/repository/org/brotli/dec/0.1.2/dec-0.1.2.jar:/home/hirosume/.m2/repository/org/apache/commons/commons-lang3/3.15.0/commons-lang3-3.15.0.jar:/home/hirosume/.m2/repository/org/apache/commons/commons-compress/1.26.2/commons-compress-1.26.2.jar:/home/hirosume/.m2/repository/commons-codec/commons-codec/1.17.0/commons-codec-1.17.0.jar:/home/hirosume/.m2/repository/commons-io/commons-io/2.16.1/commons-io-2.16.1.jar:/home/hirosume/.m2/repository/org/apache/httpcomponents/client5/httpclient5/5.2.1/httpclient5-5.2.1.jar:/home/hirosume/.m2/repository/org/apache/httpcomponents/core5/httpcore5/5.2/httpcore5-5.2.jar:/home/hirosume/.m2/repository/org/apache/httpcomponents/core5/httpcore5-h2/5.2/httpcore5-h2-5.2.jar:/home/hirosume/.m2/repository/org/testng/testng/7.10.2/testng-7.10.2.jar:/home/hirosume/.m2/repository/com/beust/jcommander/1.82/jcommander-1.82.jar:/home/hirosume/.m2/repository/org/webjars/jquery/3.7.1/jquery-3.7.1.jar:/home/hirosume/.m2/repository/io/cucumber/cucumber-java/7.20.1/cucumber-java-7.20.1.jar:/home/hirosume/.m2/repository/io/cucumber/cucumber-core/7.20.1/cucumber-core-7.20.1.jar:/home/hirosume/.m2/repository/io/cucumber/cucumber-gherkin/7.20.1/cucumber-gherkin-7.20.1.jar:/home/hirosume/.m2/repository/io/cucumber/cucumber-gherkin-messages/7.20.1/cucumber-gherkin-messages-7.20.1.jar:/home/hirosume/.m2/repository/io/cucumber/gherkin/28.0.0/gherkin-28.0.0.jar:/home/hirosume/.m2/repository/io/cucumber/messages/24.1.0/messages-24.1.0.jar:/home/hirosume/.m2/repository/io/cucumber/testng-xml-formatter/0.2.0/testng-xml-formatter-0.2.0.jar:/home/hirosume/.m2/repository/io/cucumber/query/12.2.0/query-12.2.0.jar:/home/hirosume/.m2/repository/io/cucumber/tag-expressions/6.1.0/tag-expressions-6.1.0.jar:/home/hirosume/.m2/repository/io/cucumber/cucumber-expressions/17.1.0/cucumber-expressions-17.1.0.jar:/home/hirosume/.m2/repository/io/cucumber/datatable/7.20.1/datatable-7.20.1.jar:/home/hirosume/.m2/repository/io/cucumber/cucumber-plugin/7.20.1/cucumber-plugin-7.20.1.jar:/home/hirosume/.m2/repository/io/cucumber/docstring/7.20.1/docstring-7.20.1.jar:/home/hirosume/.m2/repository/io/cucumber/html-formatter/21.7.0/html-formatter-21.7.0.jar:/home/hirosume/.m2/repository/io/cucumber/junit-xml-formatter/0.5.0/junit-xml-formatter-0.5.0.jar:/home/hirosume/.m2/repository/io/cucumber/ci-environment/10.0.1/ci-environment-10.0.1.jar:/home/hirosume/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/home/hirosume/.m2/repository/io/cucumber/cucumber-testng/7.20.1/cucumber-testng-7.20.1.jar:/home/hirosume/.m2/repository/io/cucumber/cucumber-picocontainer/7.20.1/cucumber-picocontainer-7.20.1.jar:/home/hirosume/.m2/repository/org/picocontainer/picocontainer/2.15/picocontainer-2.15.jar:/home/hirosume/.m2/repository/org/slf4j/slf4j-api/2.0.16/slf4j-api-2.0.16.jar:/home/hirosume/.m2/repository/ch/qos/logback/logback-classic/1.5.8/logback-classic-1.5.8.jar:/home/hirosume/.m2/repository/ch/qos/logback/logback-core/1.5.8/logback-core-1.5.8.jar:"/>
+    <property name="java.vm.vendor" value="Ubuntu"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="screenshot.dir" value="/home/hirosume/Documents/repo/saucedemo.com/screenshots"/>
+    <property name="java.vendor.url" value="https://ubuntu.com/"/>
+    <property name="user.timezone" value="Asia/Bangkok"/>
+    <property name="os.name" value="Linux"/>
+    <property name="java.vm.specification.version" value="17"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="/usr/lib/jvm/java-17-openjdk-amd64/lib"/>
+    <property name="sun.java.command" value="/home/hirosume/Documents/repo/saucedemo.com/target/surefire/surefirebooter-20260403113727749_3.jar /home/hirosume/Documents/repo/saucedemo.com/target/surefire 2026-04-03T11-37-27_708-jvmRun1 surefire-20260403113727749_1tmp surefire_0-20260403113727749_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="/home/hirosume/Documents/repo/saucedemo.com/target/test-classes:/home/hirosume/Documents/repo/saucedemo.com/target/classes:/home/hirosume/.m2/repository/org/seleniumhq/selenium/selenium-java/4.27.0/selenium-java-4.27.0.jar:/home/hirosume/.m2/repository/org/seleniumhq/selenium/selenium-api/4.27.0/selenium-api-4.27.0.jar:/home/hirosume/.m2/repository/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar:/home/hirosume/.m2/repository/org/seleniumhq/selenium/selenium-chrome-driver/4.27.0/selenium-chrome-driver-4.27.0.jar:/home/hirosume/.m2/repository/com/google/auto/service/auto-service-annotations/1.1.1/auto-service-annotations-1.1.1.jar:/home/hirosume/.m2/repository/org/seleniumhq/selenium/selenium-chromium-driver/4.27.0/selenium-chromium-driver-4.27.0.jar:/home/hirosume/.m2/repository/org/seleniumhq/selenium/selenium-json/4.27.0/selenium-json-4.27.0.jar:/home/hirosume/.m2/repository/org/seleniumhq/selenium/selenium-manager/4.27.0/selenium-manager-4.27.0.jar:/home/hirosume/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v129/4.27.0/selenium-devtools-v129-4.27.0.jar:/home/hirosume/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v130/4.27.0/selenium-devtools-v130-4.27.0.jar:/home/hirosume/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v131/4.27.0/selenium-devtools-v131-4.27.0.jar:/home/hirosume/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v85/4.27.0/selenium-devtools-v85-4.27.0.jar:/home/hirosume/.m2/repository/org/seleniumhq/selenium/selenium-edge-driver/4.27.0/selenium-edge-driver-4.27.0.jar:/home/hirosume/.m2/repository/org/seleniumhq/selenium/selenium-firefox-driver/4.27.0/selenium-firefox-driver-4.27.0.jar:/home/hirosume/.m2/repository/org/seleniumhq/selenium/selenium-http/4.27.0/selenium-http-4.27.0.jar:/home/hirosume/.m2/repository/dev/failsafe/failsafe/3.3.2/failsafe-3.3.2.jar:/home/hirosume/.m2/repository/org/seleniumhq/selenium/selenium-ie-driver/4.27.0/selenium-ie-driver-4.27.0.jar:/home/hirosume/.m2/repository/org/seleniumhq/selenium/selenium-remote-driver/4.27.0/selenium-remote-driver-4.27.0.jar:/home/hirosume/.m2/repository/com/google/guava/guava/33.3.1-jre/guava-33.3.1-jre.jar:/home/hirosume/.m2/repository/com/google/guava/failureaccess/1.0.2/failureaccess-1.0.2.jar:/home/hirosume/.m2/repository/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/home/hirosume/.m2/repository/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar:/home/hirosume/.m2/repository/org/checkerframework/checker-qual/3.43.0/checker-qual-3.43.0.jar:/home/hirosume/.m2/repository/com/google/j2objc/j2objc-annotations/3.0.0/j2objc-annotations-3.0.0.jar:/home/hirosume/.m2/repository/io/opentelemetry/semconv/opentelemetry-semconv/1.25.0-alpha/opentelemetry-semconv-1.25.0-alpha.jar:/home/hirosume/.m2/repository/io/opentelemetry/opentelemetry-api/1.44.1/opentelemetry-api-1.44.1.jar:/home/hirosume/.m2/repository/io/opentelemetry/opentelemetry-context/1.44.1/opentelemetry-context-1.44.1.jar:/home/hirosume/.m2/repository/io/opentelemetry/opentelemetry-exporter-logging/1.44.1/opentelemetry-exporter-logging-1.44.1.jar:/home/hirosume/.m2/repository/io/opentelemetry/opentelemetry-sdk-common/1.44.1/opentelemetry-sdk-common-1.44.1.jar:/home/hirosume/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure-spi/1.44.1/opentelemetry-sdk-extension-autoconfigure-spi-1.44.1.jar:/home/hirosume/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure/1.44.1/opentelemetry-sdk-extension-autoconfigure-1.44.1.jar:/home/hirosume/.m2/repository/io/opentelemetry/opentelemetry-api-incubator/1.44.1-alpha/opentelemetry-api-incubator-1.44.1-alpha.jar:/home/hirosume/.m2/repository/io/opentelemetry/opentelemetry-sdk-trace/1.44.1/opentelemetry-sdk-trace-1.44.1.jar:/home/hirosume/.m2/repository/io/opentelemetry/opentelemetry-sdk/1.44.1/opentelemetry-sdk-1.44.1.jar:/home/hirosume/.m2/repository/io/opentelemetry/opentelemetry-sdk-metrics/1.44.1/opentelemetry-sdk-metrics-1.44.1.jar:/home/hirosume/.m2/repository/io/opentelemetry/opentelemetry-sdk-logs/1.44.1/opentelemetry-sdk-logs-1.44.1.jar:/home/hirosume/.m2/repository/net/bytebuddy/byte-buddy/1.15.10/byte-buddy-1.15.10.jar:/home/hirosume/.m2/repository/org/seleniumhq/selenium/selenium-os/4.27.0/selenium-os-4.27.0.jar:/home/hirosume/.m2/repository/org/apache/commons/commons-exec/1.4.0/commons-exec-1.4.0.jar:/home/hirosume/.m2/repository/org/seleniumhq/selenium/selenium-safari-driver/4.27.0/selenium-safari-driver-4.27.0.jar:/home/hirosume/.m2/repository/org/seleniumhq/selenium/selenium-support/4.27.0/selenium-support-4.27.0.jar:/home/hirosume/.m2/repository/io/github/bonigarcia/webdrivermanager/5.9.2/webdrivermanager-5.9.2.jar:/home/hirosume/.m2/repository/com/google/code/gson/gson/2.11.0/gson-2.11.0.jar:/home/hirosume/.m2/repository/com/google/errorprone/error_prone_annotations/2.27.0/error_prone_annotations-2.27.0.jar:/home/hirosume/.m2/repository/com/github/docker-java/docker-java/3.4.0/docker-java-3.4.0.jar:/home/hirosume/.m2/repository/com/github/docker-java/docker-java-core/3.4.0/docker-java-core-3.4.0.jar:/home/hirosume/.m2/repository/com/github/docker-java/docker-java-api/3.4.0/docker-java-api-3.4.0.jar:/home/hirosume/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.10.3/jackson-annotations-2.10.3.jar:/home/hirosume/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.10.3/jackson-databind-2.10.3.jar:/home/hirosume/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.10.3/jackson-core-2.10.3.jar:/home/hirosume/.m2/repository/org/slf4j/jcl-over-slf4j/1.7.30/jcl-over-slf4j-1.7.30.jar:/home/hirosume/.m2/repository/com/github/docker-java/docker-java-transport-httpclient5/3.4.0/docker-java-transport-httpclient5-3.4.0.jar:/home/hirosume/.m2/repository/com/github/docker-java/docker-java-transport/3.4.0/docker-java-transport-3.4.0.jar:/home/hirosume/.m2/repository/net/java/dev/jna/jna/5.13.0/jna-5.13.0.jar:/home/hirosume/.m2/repository/org/brotli/dec/0.1.2/dec-0.1.2.jar:/home/hirosume/.m2/repository/org/apache/commons/commons-lang3/3.15.0/commons-lang3-3.15.0.jar:/home/hirosume/.m2/repository/org/apache/commons/commons-compress/1.26.2/commons-compress-1.26.2.jar:/home/hirosume/.m2/repository/commons-codec/commons-codec/1.17.0/commons-codec-1.17.0.jar:/home/hirosume/.m2/repository/commons-io/commons-io/2.16.1/commons-io-2.16.1.jar:/home/hirosume/.m2/repository/org/apache/httpcomponents/client5/httpclient5/5.2.1/httpclient5-5.2.1.jar:/home/hirosume/.m2/repository/org/apache/httpcomponents/core5/httpcore5/5.2/httpcore5-5.2.jar:/home/hirosume/.m2/repository/org/apache/httpcomponents/core5/httpcore5-h2/5.2/httpcore5-h2-5.2.jar:/home/hirosume/.m2/repository/org/testng/testng/7.10.2/testng-7.10.2.jar:/home/hirosume/.m2/repository/com/beust/jcommander/1.82/jcommander-1.82.jar:/home/hirosume/.m2/repository/org/webjars/jquery/3.7.1/jquery-3.7.1.jar:/home/hirosume/.m2/repository/io/cucumber/cucumber-java/7.20.1/cucumber-java-7.20.1.jar:/home/hirosume/.m2/repository/io/cucumber/cucumber-core/7.20.1/cucumber-core-7.20.1.jar:/home/hirosume/.m2/repository/io/cucumber/cucumber-gherkin/7.20.1/cucumber-gherkin-7.20.1.jar:/home/hirosume/.m2/repository/io/cucumber/cucumber-gherkin-messages/7.20.1/cucumber-gherkin-messages-7.20.1.jar:/home/hirosume/.m2/repository/io/cucumber/gherkin/28.0.0/gherkin-28.0.0.jar:/home/hirosume/.m2/repository/io/cucumber/messages/24.1.0/messages-24.1.0.jar:/home/hirosume/.m2/repository/io/cucumber/testng-xml-formatter/0.2.0/testng-xml-formatter-0.2.0.jar:/home/hirosume/.m2/repository/io/cucumber/query/12.2.0/query-12.2.0.jar:/home/hirosume/.m2/repository/io/cucumber/tag-expressions/6.1.0/tag-expressions-6.1.0.jar:/home/hirosume/.m2/repository/io/cucumber/cucumber-expressions/17.1.0/cucumber-expressions-17.1.0.jar:/home/hirosume/.m2/repository/io/cucumber/datatable/7.20.1/datatable-7.20.1.jar:/home/hirosume/.m2/repository/io/cucumber/cucumber-plugin/7.20.1/cucumber-plugin-7.20.1.jar:/home/hirosume/.m2/repository/io/cucumber/docstring/7.20.1/docstring-7.20.1.jar:/home/hirosume/.m2/repository/io/cucumber/html-formatter/21.7.0/html-formatter-21.7.0.jar:/home/hirosume/.m2/repository/io/cucumber/junit-xml-formatter/0.5.0/junit-xml-formatter-0.5.0.jar:/home/hirosume/.m2/repository/io/cucumber/ci-environment/10.0.1/ci-environment-10.0.1.jar:/home/hirosume/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/home/hirosume/.m2/repository/io/cucumber/cucumber-testng/7.20.1/cucumber-testng-7.20.1.jar:/home/hirosume/.m2/repository/io/cucumber/cucumber-picocontainer/7.20.1/cucumber-picocontainer-7.20.1.jar:/home/hirosume/.m2/repository/org/picocontainer/picocontainer/2.15/picocontainer-2.15.jar:/home/hirosume/.m2/repository/org/slf4j/slf4j-api/2.0.16/slf4j-api-2.0.16.jar:/home/hirosume/.m2/repository/ch/qos/logback/logback-classic/1.5.8/logback-classic-1.5.8.jar:/home/hirosume/.m2/repository/ch/qos/logback/logback-core/1.5.8/logback-core-1.5.8.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/home/hirosume"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-01-20"/>
+    <property name="java.home" value="/usr/lib/jvm/java-17-openjdk-amd64"/>
+    <property name="basedir" value="/home/hirosume/Documents/repo/saucedemo.com"/>
+    <property name="file.separator" value="/"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="surefire.real.class.path" value="/home/hirosume/Documents/repo/saucedemo.com/target/surefire/surefirebooter-20260403113727749_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="17.0.18+8-Ubuntu-124.04.1"/>
+    <property name="user.name" value="hirosume"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="6.17.0-19-generic"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="localRepository" value="/home/hirosume/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://bugs.launchpad.net/ubuntu/+source/openjdk-17"/>
+    <property name="java.io.tmpdir" value="/tmp"/>
+    <property name="java.version" value="17.0.18"/>
+    <property name="user.dir" value="/home/hirosume/Documents/repo/saucedemo.com"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="headless" value="true"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/home/hirosume/curl-http3-build/quictls-install/lib::/usr/java/packages/lib:/usr/lib/x86_64-linux-gnu/jni:/lib/x86_64-linux-gnu:/usr/lib/x86_64-linux-gnu:/usr/lib/jni:/lib:/usr/lib"/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="java.vendor" value="Ubuntu"/>
+    <property name="java.vm.version" value="17.0.18+8-Ubuntu-124.04.1"/>
+    <property name="java.specification.maintenance.version" value="1"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="61.0"/>
+  </properties>
+  <testcase name="runScenario[&quot;Successful login with valid user&quot;, &quot;SauceDemo Login Page&quot;](1)" classname="com.saucedemo.cucumber.CucumberRunner" time="2.326">
+    <system-out><![CDATA[11:37:27.964 [main] DEBUG org.testng.TestNG -- suiteXmlPath: "/home/hirosume/Documents/repo/saucedemo.com/src/test/resources/cucumber.xml"
+
+Scenario Outline: Successful login with valid user                          # src/test/resources/features/login.feature:19
+11:37:28.372 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Using WebDriverManager 5.9.2
+11:37:28.510 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome=146 in cache (valid until 12:36:20 03/04/2026 ICT)
+11:37:28.511 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome146=146.0.7680.165 in cache (valid until 08:39:09 04/04/2026 ICT)
+11:37:28.511 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+11:37:28.520 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Driver chromedriver 146.0.7680.165 found in cache
+11:37:28.521 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.chrome.driver as /home/hirosume/.cache/selenium/chromedriver/linux64/146.0.7680.165/chromedriver
+  Given the user is on the SauceDemo login page                             # com.saucedemo.cucumber.LoginStepDefs.userOnLoginPage()
+  When the user enters username "standard_user" and password "secret_sauce" # com.saucedemo.cucumber.LoginStepDefs.enterCredentials(java.lang.String,java.lang.String)
+  And the user clicks the Login button                                      # com.saucedemo.cucumber.LoginStepDefs.clickLogin()
+  Then the user should be redirected to the inventory page                  # com.saucedemo.cucumber.LoginStepDefs.redirectedToInventory()
+]]></system-out>
+    <system-err><![CDATA[Apr 03, 2026 11:37:28 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Apr 03, 2026 11:37:28 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.153. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Successful login with valid user&quot;, &quot;SauceDemo Login Page&quot;](2)" classname="com.saucedemo.cucumber.CucumberRunner" time="1.823">
+    <system-out><![CDATA[
+Scenario Outline: Successful login with valid user                        # src/test/resources/features/login.feature:20
+11:37:30.653 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Using WebDriverManager 5.9.2
+11:37:30.656 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome=146 in cache (valid until 12:36:20 03/04/2026 ICT)
+11:37:30.656 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome146=146.0.7680.165 in cache (valid until 08:39:09 04/04/2026 ICT)
+11:37:30.657 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+11:37:30.658 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Driver chromedriver 146.0.7680.165 found in cache
+11:37:30.658 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.chrome.driver as /home/hirosume/.cache/selenium/chromedriver/linux64/146.0.7680.165/chromedriver
+  Given the user is on the SauceDemo login page                           # com.saucedemo.cucumber.LoginStepDefs.userOnLoginPage()
+  When the user enters username "visual_user" and password "secret_sauce" # com.saucedemo.cucumber.LoginStepDefs.enterCredentials(java.lang.String,java.lang.String)
+  And the user clicks the Login button                                    # com.saucedemo.cucumber.LoginStepDefs.clickLogin()
+  Then the user should be redirected to the inventory page                # com.saucedemo.cucumber.LoginStepDefs.redirectedToInventory()
+]]></system-out>
+    <system-err><![CDATA[Apr 03, 2026 11:37:30 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Apr 03, 2026 11:37:30 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.153. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Successful login with valid user&quot;, &quot;SauceDemo Login Page&quot;](3)" classname="com.saucedemo.cucumber.CucumberRunner" time="2.032">
+    <system-out><![CDATA[
+Scenario Outline: Successful login with valid user                       # src/test/resources/features/login.feature:21
+11:37:32.476 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Using WebDriverManager 5.9.2
+11:37:32.480 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome=146 in cache (valid until 12:36:20 03/04/2026 ICT)
+11:37:32.480 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome146=146.0.7680.165 in cache (valid until 08:39:09 04/04/2026 ICT)
+11:37:32.480 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+11:37:32.483 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Driver chromedriver 146.0.7680.165 found in cache
+11:37:32.483 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.chrome.driver as /home/hirosume/.cache/selenium/chromedriver/linux64/146.0.7680.165/chromedriver
+  Given the user is on the SauceDemo login page                          # com.saucedemo.cucumber.LoginStepDefs.userOnLoginPage()
+  When the user enters username "error_user" and password "secret_sauce" # com.saucedemo.cucumber.LoginStepDefs.enterCredentials(java.lang.String,java.lang.String)
+  And the user clicks the Login button                                   # com.saucedemo.cucumber.LoginStepDefs.clickLogin()
+  Then the user should be redirected to the inventory page               # com.saucedemo.cucumber.LoginStepDefs.redirectedToInventory()
+]]></system-out>
+    <system-err><![CDATA[Apr 03, 2026 11:37:32 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Apr 03, 2026 11:37:32 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.153. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Successful login with valid user&quot;, &quot;SauceDemo Login Page&quot;](4)" classname="com.saucedemo.cucumber.CucumberRunner" time="7.344">
+    <system-out><![CDATA[
+Scenario Outline: Successful login with valid user                                    # src/test/resources/features/login.feature:22
+11:37:34.508 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Using WebDriverManager 5.9.2
+11:37:34.511 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome=146 in cache (valid until 12:36:20 03/04/2026 ICT)
+11:37:34.511 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome146=146.0.7680.165 in cache (valid until 08:39:09 04/04/2026 ICT)
+11:37:34.512 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+11:37:34.513 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Driver chromedriver 146.0.7680.165 found in cache
+11:37:34.513 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.chrome.driver as /home/hirosume/.cache/selenium/chromedriver/linux64/146.0.7680.165/chromedriver
+  Given the user is on the SauceDemo login page                                       # com.saucedemo.cucumber.LoginStepDefs.userOnLoginPage()
+  When the user enters username "performance_glitch_user" and password "secret_sauce" # com.saucedemo.cucumber.LoginStepDefs.enterCredentials(java.lang.String,java.lang.String)
+  And the user clicks the Login button                                                # com.saucedemo.cucumber.LoginStepDefs.clickLogin()
+  Then the user should be redirected to the inventory page                            # com.saucedemo.cucumber.LoginStepDefs.redirectedToInventory()
+]]></system-out>
+    <system-err><![CDATA[Apr 03, 2026 11:37:34 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Apr 03, 2026 11:37:34 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.153. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Successful login with valid user&quot;, &quot;SauceDemo Login Page&quot;](5)" classname="com.saucedemo.cucumber.CucumberRunner" time="2.03">
+    <system-out><![CDATA[
+Scenario Outline: Successful login with valid user                         # src/test/resources/features/login.feature:23
+11:37:41.851 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Using WebDriverManager 5.9.2
+11:37:41.854 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome=146 in cache (valid until 12:36:20 03/04/2026 ICT)
+11:37:41.854 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome146=146.0.7680.165 in cache (valid until 08:39:09 04/04/2026 ICT)
+11:37:41.854 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+11:37:41.855 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Driver chromedriver 146.0.7680.165 found in cache
+11:37:41.856 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.chrome.driver as /home/hirosume/.cache/selenium/chromedriver/linux64/146.0.7680.165/chromedriver
+  Given the user is on the SauceDemo login page                            # com.saucedemo.cucumber.LoginStepDefs.userOnLoginPage()
+  When the user enters username "problem_user" and password "secret_sauce" # com.saucedemo.cucumber.LoginStepDefs.enterCredentials(java.lang.String,java.lang.String)
+  And the user clicks the Login button                                     # com.saucedemo.cucumber.LoginStepDefs.clickLogin()
+  Then the user should be redirected to the inventory page                 # com.saucedemo.cucumber.LoginStepDefs.redirectedToInventory()
+]]></system-out>
+    <system-err><![CDATA[Apr 03, 2026 11:37:42 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Apr 03, 2026 11:37:42 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.153. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Login fails with wrong password&quot;, &quot;SauceDemo Login Page&quot;](6)" classname="com.saucedemo.cucumber.CucumberRunner" time="2.034">
+    <system-out><![CDATA[
+Scenario: Login fails with wrong password                                                                               # src/test/resources/features/login.feature:27
+11:37:43.881 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Using WebDriverManager 5.9.2
+11:37:43.884 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome=146 in cache (valid until 12:36:20 03/04/2026 ICT)
+11:37:43.884 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome146=146.0.7680.165 in cache (valid until 08:39:09 04/04/2026 ICT)
+11:37:43.884 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+11:37:43.886 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Driver chromedriver 146.0.7680.165 found in cache
+11:37:43.886 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.chrome.driver as /home/hirosume/.cache/selenium/chromedriver/linux64/146.0.7680.165/chromedriver
+  Given the user is on the SauceDemo login page                                                                         # com.saucedemo.cucumber.LoginStepDefs.userOnLoginPage()
+  When the user enters username "standard_user" and password "wrongpassword"                                            # com.saucedemo.cucumber.LoginStepDefs.enterCredentials(java.lang.String,java.lang.String)
+  And the user clicks the Login button                                                                                  # com.saucedemo.cucumber.LoginStepDefs.clickLogin()
+  Then an error message "Epic sadface: Username and password do not match any user in this service" should be displayed # com.saucedemo.cucumber.LoginStepDefs.errorMessageDisplayed(java.lang.String)
+  And the user should stay on the login page                                                                            # com.saucedemo.cucumber.LoginStepDefs.stayOnLoginPage()
+]]></system-out>
+    <system-err><![CDATA[Apr 03, 2026 11:37:44 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Apr 03, 2026 11:37:44 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.153. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Login fails with non-existent user&quot;, &quot;SauceDemo Login Page&quot;](7)" classname="com.saucedemo.cucumber.CucumberRunner" time="1.758">
+    <system-out><![CDATA[
+Scenario: Login fails with non-existent user                                                                            # src/test/resources/features/login.feature:33
+11:37:45.917 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Using WebDriverManager 5.9.2
+11:37:45.920 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome=146 in cache (valid until 12:36:20 03/04/2026 ICT)
+11:37:45.920 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome146=146.0.7680.165 in cache (valid until 08:39:09 04/04/2026 ICT)
+11:37:45.920 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+11:37:45.925 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Driver chromedriver 146.0.7680.165 found in cache
+11:37:45.925 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.chrome.driver as /home/hirosume/.cache/selenium/chromedriver/linux64/146.0.7680.165/chromedriver
+  Given the user is on the SauceDemo login page                                                                         # com.saucedemo.cucumber.LoginStepDefs.userOnLoginPage()
+  When the user enters username "fake_user" and password "secret_sauce"                                                 # com.saucedemo.cucumber.LoginStepDefs.enterCredentials(java.lang.String,java.lang.String)
+  And the user clicks the Login button                                                                                  # com.saucedemo.cucumber.LoginStepDefs.clickLogin()
+  Then an error message "Epic sadface: Username and password do not match any user in this service" should be displayed # com.saucedemo.cucumber.LoginStepDefs.errorMessageDisplayed(java.lang.String)
+  And the user should stay on the login page                                                                            # com.saucedemo.cucumber.LoginStepDefs.stayOnLoginPage()
+]]></system-out>
+    <system-err><![CDATA[Apr 03, 2026 11:37:46 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Apr 03, 2026 11:37:46 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.153. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Login fails with empty username&quot;, &quot;SauceDemo Login Page&quot;](8)" classname="com.saucedemo.cucumber.CucumberRunner" time="2.05">
+    <system-out><![CDATA[
+Scenario: Login fails with empty username                                        # src/test/resources/features/login.feature:39
+11:37:47.673 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Using WebDriverManager 5.9.2
+11:37:47.675 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome=146 in cache (valid until 12:36:20 03/04/2026 ICT)
+11:37:47.675 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome146=146.0.7680.165 in cache (valid until 08:39:09 04/04/2026 ICT)
+11:37:47.675 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+11:37:47.676 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Driver chromedriver 146.0.7680.165 found in cache
+11:37:47.676 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.chrome.driver as /home/hirosume/.cache/selenium/chromedriver/linux64/146.0.7680.165/chromedriver
+  Given the user is on the SauceDemo login page                                  # com.saucedemo.cucumber.LoginStepDefs.userOnLoginPage()
+  When the user enters username "" and password "secret_sauce"                   # com.saucedemo.cucumber.LoginStepDefs.enterCredentials(java.lang.String,java.lang.String)
+  And the user clicks the Login button                                           # com.saucedemo.cucumber.LoginStepDefs.clickLogin()
+  Then an error message "Epic sadface: Username is required" should be displayed # com.saucedemo.cucumber.LoginStepDefs.errorMessageDisplayed(java.lang.String)
+]]></system-out>
+    <system-err><![CDATA[Apr 03, 2026 11:37:47 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Apr 03, 2026 11:37:47 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.153. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Login fails with empty password&quot;, &quot;SauceDemo Login Page&quot;](9)" classname="com.saucedemo.cucumber.CucumberRunner" time="2.014">
+    <system-out><![CDATA[
+Scenario: Login fails with empty password                                        # src/test/resources/features/login.feature:44
+11:37:49.723 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Using WebDriverManager 5.9.2
+11:37:49.724 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome=146 in cache (valid until 12:36:20 03/04/2026 ICT)
+11:37:49.725 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome146=146.0.7680.165 in cache (valid until 08:39:09 04/04/2026 ICT)
+11:37:49.725 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+11:37:49.726 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Driver chromedriver 146.0.7680.165 found in cache
+11:37:49.726 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.chrome.driver as /home/hirosume/.cache/selenium/chromedriver/linux64/146.0.7680.165/chromedriver
+  Given the user is on the SauceDemo login page                                  # com.saucedemo.cucumber.LoginStepDefs.userOnLoginPage()
+  When the user enters username "standard_user" and password ""                  # com.saucedemo.cucumber.LoginStepDefs.enterCredentials(java.lang.String,java.lang.String)
+  And the user clicks the Login button                                           # com.saucedemo.cucumber.LoginStepDefs.clickLogin()
+  Then an error message "Epic sadface: Password is required" should be displayed # com.saucedemo.cucumber.LoginStepDefs.errorMessageDisplayed(java.lang.String)
+]]></system-out>
+    <system-err><![CDATA[Apr 03, 2026 11:37:49 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Apr 03, 2026 11:37:49 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.153. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Login fails with both fields empty&quot;, &quot;SauceDemo Login Page&quot;](10)" classname="com.saucedemo.cucumber.CucumberRunner" time="1.863">
+    <system-out><![CDATA[
+Scenario: Login fails with both fields empty                                     # src/test/resources/features/login.feature:49
+11:37:51.737 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Using WebDriverManager 5.9.2
+11:37:51.739 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome=146 in cache (valid until 12:36:20 03/04/2026 ICT)
+11:37:51.739 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome146=146.0.7680.165 in cache (valid until 08:39:09 04/04/2026 ICT)
+11:37:51.739 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+11:37:51.740 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Driver chromedriver 146.0.7680.165 found in cache
+11:37:51.740 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.chrome.driver as /home/hirosume/.cache/selenium/chromedriver/linux64/146.0.7680.165/chromedriver
+  Given the user is on the SauceDemo login page                                  # com.saucedemo.cucumber.LoginStepDefs.userOnLoginPage()
+  When the user clicks the Login button                                          # com.saucedemo.cucumber.LoginStepDefs.clickLogin()
+  Then an error message "Epic sadface: Username is required" should be displayed # com.saucedemo.cucumber.LoginStepDefs.errorMessageDisplayed(java.lang.String)
+]]></system-out>
+    <system-err><![CDATA[Apr 03, 2026 11:37:51 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Apr 03, 2026 11:37:51 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.153. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Login fails for locked-out user&quot;, &quot;SauceDemo Login Page&quot;](11)" classname="com.saucedemo.cucumber.CucumberRunner" time="1.98">
+    <system-out><![CDATA[
+Scenario: Login fails for locked-out user                                                         # src/test/resources/features/login.feature:53
+11:37:53.600 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Using WebDriverManager 5.9.2
+11:37:53.602 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome=146 in cache (valid until 12:36:20 03/04/2026 ICT)
+11:37:53.602 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome146=146.0.7680.165 in cache (valid until 08:39:09 04/04/2026 ICT)
+11:37:53.602 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+11:37:53.603 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Driver chromedriver 146.0.7680.165 found in cache
+11:37:53.603 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.chrome.driver as /home/hirosume/.cache/selenium/chromedriver/linux64/146.0.7680.165/chromedriver
+  Given the user is on the SauceDemo login page                                                   # com.saucedemo.cucumber.LoginStepDefs.userOnLoginPage()
+  When the user enters username "locked_out_user" and password "secret_sauce"                     # com.saucedemo.cucumber.LoginStepDefs.enterCredentials(java.lang.String,java.lang.String)
+  And the user clicks the Login button                                                            # com.saucedemo.cucumber.LoginStepDefs.clickLogin()
+  Then an error message "Epic sadface: Sorry, this user has been locked out." should be displayed # com.saucedemo.cucumber.LoginStepDefs.errorMessageDisplayed(java.lang.String)
+  And the user should stay on the login page                                                      # com.saucedemo.cucumber.LoginStepDefs.stayOnLoginPage()
+]]></system-out>
+    <system-err><![CDATA[Apr 03, 2026 11:37:53 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Apr 03, 2026 11:37:53 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.153. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Error dismiss button is visible when error appears&quot;, &quot;SauceDemo Login Page&quot;](12)" classname="com.saucedemo.cucumber.CucumberRunner" time="1.811">
+    <system-out><![CDATA[
+Scenario: Error dismiss button is visible when error appears         # src/test/resources/features/login.feature:61
+11:37:55.581 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Using WebDriverManager 5.9.2
+11:37:55.583 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome=146 in cache (valid until 12:36:20 03/04/2026 ICT)
+11:37:55.583 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome146=146.0.7680.165 in cache (valid until 08:39:09 04/04/2026 ICT)
+11:37:55.583 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+11:37:55.584 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Driver chromedriver 146.0.7680.165 found in cache
+11:37:55.584 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.chrome.driver as /home/hirosume/.cache/selenium/chromedriver/linux64/146.0.7680.165/chromedriver
+  Given the user is on the SauceDemo login page                      # com.saucedemo.cucumber.LoginStepDefs.userOnLoginPage()
+  When the user enters username "fake_user" and password "wrongpass" # com.saucedemo.cucumber.LoginStepDefs.enterCredentials(java.lang.String,java.lang.String)
+  And the user clicks the Login button                               # com.saucedemo.cucumber.LoginStepDefs.clickLogin()
+  Then the error message container should be visible                 # com.saucedemo.cucumber.LoginStepDefs.errorContainerVisible()
+  And the error dismiss button should be visible                     # com.saucedemo.cucumber.LoginStepDefs.dismissButtonVisible()
+]]></system-out>
+    <system-err><![CDATA[Apr 03, 2026 11:37:55 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Apr 03, 2026 11:37:55 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.153. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Direct access to inventory without login redirects to login&quot;, &quot;SauceDemo Login Page&quot;](13)" classname="com.saucedemo.cucumber.CucumberRunner" time="1.759">
+    <system-out><![CDATA[
+Scenario: Direct access to inventory without login redirects to login       # src/test/resources/features/login.feature:77
+11:37:57.392 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Using WebDriverManager 5.9.2
+11:37:57.394 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome=146 in cache (valid until 12:36:20 03/04/2026 ICT)
+11:37:57.394 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome146=146.0.7680.165 in cache (valid until 08:39:09 04/04/2026 ICT)
+11:37:57.394 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+11:37:57.395 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Driver chromedriver 146.0.7680.165 found in cache
+11:37:57.395 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.chrome.driver as /home/hirosume/.cache/selenium/chromedriver/linux64/146.0.7680.165/chromedriver
+  Given the user is on the SauceDemo login page                             # com.saucedemo.cucumber.LoginStepDefs.userOnLoginPage()
+  When the user navigates directly to the inventory page without logging in # com.saucedemo.cucumber.LoginStepDefs.navigateDirectToInventory()
+  Then the user should be redirected to the login page                      # com.saucedemo.cucumber.LoginStepDefs.redirectedToLogin()
+]]></system-out>
+    <system-err><![CDATA[Apr 03, 2026 11:37:57 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Apr 03, 2026 11:37:57 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.153. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Logout clears the session&quot;, &quot;SauceDemo Login Page&quot;](14)" classname="com.saucedemo.cucumber.CucumberRunner" time="1.931">
+    <system-out><![CDATA[
+Scenario: Logout clears the session                                 # src/test/resources/features/login.feature:83
+11:37:59.151 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Using WebDriverManager 5.9.2
+11:37:59.153 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome=146 in cache (valid until 12:36:20 03/04/2026 ICT)
+11:37:59.153 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome146=146.0.7680.165 in cache (valid until 08:39:09 04/04/2026 ICT)
+11:37:59.153 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+11:37:59.154 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Driver chromedriver 146.0.7680.165 found in cache
+11:37:59.154 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.chrome.driver as /home/hirosume/.cache/selenium/chromedriver/linux64/146.0.7680.165/chromedriver
+  Given the user is on the SauceDemo login page                     # com.saucedemo.cucumber.LoginStepDefs.userOnLoginPage()
+  Given the user is logged in with "standard_user" / "secret_sauce" # com.saucedemo.cucumber.LoginStepDefs.userLoggedIn(java.lang.String,java.lang.String)
+  When the user logs out                                            # com.saucedemo.cucumber.LoginStepDefs.userLogsOut()
+  Then the user should be redirected to the login page              # com.saucedemo.cucumber.LoginStepDefs.redirectedToLogin()
+  And the user should not be able to access the inventory page      # com.saucedemo.cucumber.LoginStepDefs.cannotAccessInventory()
+]]></system-out>
+    <system-err><![CDATA[Apr 03, 2026 11:37:59 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Apr 03, 2026 11:37:59 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.153. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Leading space in username fails authentication&quot;, &quot;SauceDemo Login Page&quot;](15)" classname="com.saucedemo.cucumber.CucumberRunner" time="1.97">
+    <system-out><![CDATA[
+Scenario: Leading space in username fails authentication                                                                # src/test/resources/features/login.feature:91
+11:38:01.082 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Using WebDriverManager 5.9.2
+11:38:01.085 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome=146 in cache (valid until 12:36:20 03/04/2026 ICT)
+11:38:01.085 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome146=146.0.7680.165 in cache (valid until 08:39:09 04/04/2026 ICT)
+11:38:01.085 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+11:38:01.086 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Driver chromedriver 146.0.7680.165 found in cache
+11:38:01.086 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.chrome.driver as /home/hirosume/.cache/selenium/chromedriver/linux64/146.0.7680.165/chromedriver
+  Given the user is on the SauceDemo login page                                                                         # com.saucedemo.cucumber.LoginStepDefs.userOnLoginPage()
+  When the user enters username " standard_user" and password "secret_sauce"                                            # com.saucedemo.cucumber.LoginStepDefs.enterCredentials(java.lang.String,java.lang.String)
+  And the user clicks the Login button                                                                                  # com.saucedemo.cucumber.LoginStepDefs.clickLogin()
+  Then an error message "Epic sadface: Username and password do not match any user in this service" should be displayed # com.saucedemo.cucumber.LoginStepDefs.errorMessageDisplayed(java.lang.String)
+]]></system-out>
+    <system-err><![CDATA[Apr 03, 2026 11:38:01 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Apr 03, 2026 11:38:01 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.153. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Trailing space in username fails authentication&quot;, &quot;SauceDemo Login Page&quot;](16)" classname="com.saucedemo.cucumber.CucumberRunner" time="2.089">
+    <system-out><![CDATA[
+Scenario: Trailing space in username fails authentication                                                               # src/test/resources/features/login.feature:96
+11:38:03.054 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Using WebDriverManager 5.9.2
+11:38:03.056 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome=146 in cache (valid until 12:36:20 03/04/2026 ICT)
+11:38:03.056 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome146=146.0.7680.165 in cache (valid until 08:39:09 04/04/2026 ICT)
+11:38:03.056 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+11:38:03.057 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Driver chromedriver 146.0.7680.165 found in cache
+11:38:03.057 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.chrome.driver as /home/hirosume/.cache/selenium/chromedriver/linux64/146.0.7680.165/chromedriver
+  Given the user is on the SauceDemo login page                                                                         # com.saucedemo.cucumber.LoginStepDefs.userOnLoginPage()
+  When the user enters username "standard_user " and password "secret_sauce"                                            # com.saucedemo.cucumber.LoginStepDefs.enterCredentials(java.lang.String,java.lang.String)
+  And the user clicks the Login button                                                                                  # com.saucedemo.cucumber.LoginStepDefs.clickLogin()
+  Then an error message "Epic sadface: Username and password do not match any user in this service" should be displayed # com.saucedemo.cucumber.LoginStepDefs.errorMessageDisplayed(java.lang.String)
+]]></system-out>
+    <system-err><![CDATA[Apr 03, 2026 11:38:03 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Apr 03, 2026 11:38:03 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.153. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Case-sensitive username must match exactly&quot;, &quot;SauceDemo Login Page&quot;](17)" classname="com.saucedemo.cucumber.CucumberRunner" time="2.304">
+    <system-out><![CDATA[
+Scenario: Case-sensitive username must match exactly                                                                    # src/test/resources/features/login.feature:101
+11:38:05.141 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Using WebDriverManager 5.9.2
+11:38:05.143 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome=146 in cache (valid until 12:36:20 03/04/2026 ICT)
+11:38:05.143 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome146=146.0.7680.165 in cache (valid until 08:39:09 04/04/2026 ICT)
+11:38:05.143 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+11:38:05.144 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Driver chromedriver 146.0.7680.165 found in cache
+11:38:05.144 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.chrome.driver as /home/hirosume/.cache/selenium/chromedriver/linux64/146.0.7680.165/chromedriver
+  Given the user is on the SauceDemo login page                                                                         # com.saucedemo.cucumber.LoginStepDefs.userOnLoginPage()
+  When the user enters username "STANDARD_USER" and password "secret_sauce"                                             # com.saucedemo.cucumber.LoginStepDefs.enterCredentials(java.lang.String,java.lang.String)
+  And the user clicks the Login button                                                                                  # com.saucedemo.cucumber.LoginStepDefs.clickLogin()
+  Then an error message "Epic sadface: Username and password do not match any user in this service" should be displayed # com.saucedemo.cucumber.LoginStepDefs.errorMessageDisplayed(java.lang.String)
+]]></system-out>
+    <system-err><![CDATA[Apr 03, 2026 11:38:05 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Apr 03, 2026 11:38:05 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.153. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Mixed-case username fails authentication&quot;, &quot;SauceDemo Login Page&quot;](18)" classname="com.saucedemo.cucumber.CucumberRunner" time="1.771">
+    <system-out><![CDATA[
+Scenario: Mixed-case username fails authentication                                                                      # src/test/resources/features/login.feature:106
+11:38:07.445 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Using WebDriverManager 5.9.2
+11:38:07.447 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome=146 in cache (valid until 12:36:20 03/04/2026 ICT)
+11:38:07.447 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome146=146.0.7680.165 in cache (valid until 08:39:09 04/04/2026 ICT)
+11:38:07.447 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+11:38:07.448 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Driver chromedriver 146.0.7680.165 found in cache
+11:38:07.448 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.chrome.driver as /home/hirosume/.cache/selenium/chromedriver/linux64/146.0.7680.165/chromedriver
+  Given the user is on the SauceDemo login page                                                                         # com.saucedemo.cucumber.LoginStepDefs.userOnLoginPage()
+  When the user enters username "Standard_User" and password "secret_sauce"                                             # com.saucedemo.cucumber.LoginStepDefs.enterCredentials(java.lang.String,java.lang.String)
+  And the user clicks the Login button                                                                                  # com.saucedemo.cucumber.LoginStepDefs.clickLogin()
+  Then an error message "Epic sadface: Username and password do not match any user in this service" should be displayed # com.saucedemo.cucumber.LoginStepDefs.errorMessageDisplayed(java.lang.String)
+]]></system-out>
+    <system-err><![CDATA[Apr 03, 2026 11:38:07 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Apr 03, 2026 11:38:07 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.153. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;SQL injection payload is treated as literal string&quot;, &quot;SauceDemo Login Page&quot;](19)" classname="com.saucedemo.cucumber.CucumberRunner" time="1.811">
+    <system-out><![CDATA[
+Scenario: SQL injection payload is treated as literal string                                                            # src/test/resources/features/login.feature:111
+11:38:09.216 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Using WebDriverManager 5.9.2
+11:38:09.219 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome=146 in cache (valid until 12:36:20 03/04/2026 ICT)
+11:38:09.219 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome146=146.0.7680.165 in cache (valid until 08:39:09 04/04/2026 ICT)
+11:38:09.219 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+11:38:09.221 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Driver chromedriver 146.0.7680.165 found in cache
+11:38:09.221 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.chrome.driver as /home/hirosume/.cache/selenium/chromedriver/linux64/146.0.7680.165/chromedriver
+  Given the user is on the SauceDemo login page                                                                         # com.saucedemo.cucumber.LoginStepDefs.userOnLoginPage()
+  When the user enters username "' OR 1=1--" and password "secret_sauce"                                                # com.saucedemo.cucumber.LoginStepDefs.enterCredentials(java.lang.String,java.lang.String)
+  And the user clicks the Login button                                                                                  # com.saucedemo.cucumber.LoginStepDefs.clickLogin()
+  Then an error message "Epic sadface: Username and password do not match any user in this service" should be displayed # com.saucedemo.cucumber.LoginStepDefs.errorMessageDisplayed(java.lang.String)
+  And the user should stay on the login page                                                                            # com.saucedemo.cucumber.LoginStepDefs.stayOnLoginPage()
+]]></system-out>
+    <system-err><![CDATA[Apr 03, 2026 11:38:09 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Apr 03, 2026 11:38:09 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.153. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;XSS payload in username is not executed&quot;, &quot;SauceDemo Login Page&quot;](20)" classname="com.saucedemo.cucumber.CucumberRunner" time="1.866">
+    <system-out><![CDATA[
+Scenario: XSS payload in username is not executed                                                                       # src/test/resources/features/login.feature:117
+11:38:11.028 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Using WebDriverManager 5.9.2
+11:38:11.030 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome=146 in cache (valid until 12:36:20 03/04/2026 ICT)
+11:38:11.030 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome146=146.0.7680.165 in cache (valid until 08:39:09 04/04/2026 ICT)
+11:38:11.031 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+11:38:11.032 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Driver chromedriver 146.0.7680.165 found in cache
+11:38:11.032 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.chrome.driver as /home/hirosume/.cache/selenium/chromedriver/linux64/146.0.7680.165/chromedriver
+  Given the user is on the SauceDemo login page                                                                         # com.saucedemo.cucumber.LoginStepDefs.userOnLoginPage()
+  When the user enters username "<script>alert(1)</script>" and password "secret_sauce"                                 # com.saucedemo.cucumber.LoginStepDefs.enterCredentials(java.lang.String,java.lang.String)
+  And the user clicks the Login button                                                                                  # com.saucedemo.cucumber.LoginStepDefs.clickLogin()
+  Then an error message "Epic sadface: Username and password do not match any user in this service" should be displayed # com.saucedemo.cucumber.LoginStepDefs.errorMessageDisplayed(java.lang.String)
+  And the user should stay on the login page                                                                            # com.saucedemo.cucumber.LoginStepDefs.stayOnLoginPage()
+]]></system-out>
+    <system-err><![CDATA[Apr 03, 2026 11:38:11 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Apr 03, 2026 11:38:11 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.153. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;XSS payload in password is not executed&quot;, &quot;SauceDemo Login Page&quot;](21)" classname="com.saucedemo.cucumber.CucumberRunner" time="1.719">
+    <system-out><![CDATA[
+Scenario: XSS payload in password is not executed                                                                       # src/test/resources/features/login.feature:123
+11:38:12.895 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Using WebDriverManager 5.9.2
+11:38:12.897 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome=146 in cache (valid until 12:36:20 03/04/2026 ICT)
+11:38:12.897 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome146=146.0.7680.165 in cache (valid until 08:39:09 04/04/2026 ICT)
+11:38:12.897 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+11:38:12.898 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Driver chromedriver 146.0.7680.165 found in cache
+11:38:12.898 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.chrome.driver as /home/hirosume/.cache/selenium/chromedriver/linux64/146.0.7680.165/chromedriver
+  Given the user is on the SauceDemo login page                                                                         # com.saucedemo.cucumber.LoginStepDefs.userOnLoginPage()
+  When the user enters username "standard_user" and password "<script>alert(1)</script>"                                # com.saucedemo.cucumber.LoginStepDefs.enterCredentials(java.lang.String,java.lang.String)
+  And the user clicks the Login button                                                                                  # com.saucedemo.cucumber.LoginStepDefs.clickLogin()
+  Then an error message "Epic sadface: Username and password do not match any user in this service" should be displayed # com.saucedemo.cucumber.LoginStepDefs.errorMessageDisplayed(java.lang.String)
+]]></system-out>
+    <system-err><![CDATA[Apr 03, 2026 11:38:13 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Apr 03, 2026 11:38:13 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.153. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Error persists after navigating away and returning&quot;, &quot;SauceDemo Login Page&quot;](22)" classname="com.saucedemo.cucumber.CucumberRunner" time="2.227">
+    <system-out><![CDATA[
+Scenario: Error persists after navigating away and returning                   # src/test/resources/features/login.feature:146
+11:38:14.613 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Using WebDriverManager 5.9.2
+11:38:14.615 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome=146 in cache (valid until 12:36:20 03/04/2026 ICT)
+11:38:14.615 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome146=146.0.7680.165 in cache (valid until 08:39:09 04/04/2026 ICT)
+11:38:14.615 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+11:38:14.616 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Driver chromedriver 146.0.7680.165 found in cache
+11:38:14.616 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.chrome.driver as /home/hirosume/.cache/selenium/chromedriver/linux64/146.0.7680.165/chromedriver
+  Given the user is on the SauceDemo login page                                # com.saucedemo.cucumber.LoginStepDefs.userOnLoginPage()
+  Given the user enters username "locked_out_user" and password "secret_sauce" # com.saucedemo.cucumber.LoginStepDefs.enterCredentials(java.lang.String,java.lang.String)
+  And the user clicks the Login button                                         # com.saucedemo.cucumber.LoginStepDefs.clickLogin()
+  When the user navigates to another page and returns to the login page        # com.saucedemo.cucumber.LoginStepDefs.navigateAwayAndReturn()
+  Then the error message should still be visible                               # com.saucedemo.cucumber.LoginStepDefs.errorStillVisible()
+]]></system-out>
+    <system-err><![CDATA[Apr 03, 2026 11:38:14 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Apr 03, 2026 11:38:14 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.153. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Error persists after page reload&quot;, &quot;SauceDemo Login Page&quot;](23)" classname="com.saucedemo.cucumber.CucumberRunner" time="2.048">
+    <system-out><![CDATA[
+Scenario: Error persists after page reload                                     # src/test/resources/features/login.feature:152
+11:38:16.840 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Using WebDriverManager 5.9.2
+11:38:16.842 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome=146 in cache (valid until 12:36:20 03/04/2026 ICT)
+11:38:16.842 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome146=146.0.7680.165 in cache (valid until 08:39:09 04/04/2026 ICT)
+11:38:16.842 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+11:38:16.843 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Driver chromedriver 146.0.7680.165 found in cache
+11:38:16.843 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.chrome.driver as /home/hirosume/.cache/selenium/chromedriver/linux64/146.0.7680.165/chromedriver
+  Given the user is on the SauceDemo login page                                # com.saucedemo.cucumber.LoginStepDefs.userOnLoginPage()
+  Given the user enters username "locked_out_user" and password "secret_sauce" # com.saucedemo.cucumber.LoginStepDefs.enterCredentials(java.lang.String,java.lang.String)
+  And the user clicks the Login button                                         # com.saucedemo.cucumber.LoginStepDefs.clickLogin()
+  When the user refreshes the page                                             # com.saucedemo.cucumber.LoginStepDefs.refreshPage()
+  Then the error message should still be visible                               # com.saucedemo.cucumber.LoginStepDefs.errorStillVisible()
+]]></system-out>
+    <system-err><![CDATA[Apr 03, 2026 11:38:17 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Apr 03, 2026 11:38:17 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.153. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Pressing Enter on password field submits the login form&quot;, &quot;SauceDemo Login Page&quot;](24)" classname="com.saucedemo.cucumber.CucumberRunner" time="1.789">
+    <system-out><![CDATA[
+Scenario: Pressing Enter on password field submits the login form           # src/test/resources/features/login.feature:160
+11:38:18.888 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Using WebDriverManager 5.9.2
+11:38:18.890 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome=146 in cache (valid until 12:36:20 03/04/2026 ICT)
+11:38:18.890 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome146=146.0.7680.165 in cache (valid until 08:39:09 04/04/2026 ICT)
+11:38:18.890 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+11:38:18.891 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Driver chromedriver 146.0.7680.165 found in cache
+11:38:18.891 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.chrome.driver as /home/hirosume/.cache/selenium/chromedriver/linux64/146.0.7680.165/chromedriver
+  Given the user is on the SauceDemo login page                             # com.saucedemo.cucumber.LoginStepDefs.userOnLoginPage()
+  When the user enters username "standard_user" and password "secret_sauce" # com.saucedemo.cucumber.LoginStepDefs.enterCredentials(java.lang.String,java.lang.String)
+  And the user presses Enter on the password field                          # com.saucedemo.cucumber.LoginStepDefs.pressEnterOnPassword()
+  Then the user should be redirected to the inventory page                  # com.saucedemo.cucumber.LoginStepDefs.redirectedToInventory()
+]]></system-out>
+    <system-err><![CDATA[Apr 03, 2026 11:38:19 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Apr 03, 2026 11:38:19 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.153. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Page title is &quot;Swag Labs&quot;&quot;, &quot;SauceDemo Login Page&quot;](25)" classname="com.saucedemo.cucumber.CucumberRunner" time="1.839">
+    <system-out><![CDATA[
+Scenario: Page title is "Swag Labs"             # src/test/resources/features/login.feature:167
+11:38:20.678 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Using WebDriverManager 5.9.2
+11:38:20.680 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome=146 in cache (valid until 12:36:20 03/04/2026 ICT)
+11:38:20.680 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome146=146.0.7680.165 in cache (valid until 08:39:09 04/04/2026 ICT)
+11:38:20.680 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+11:38:20.681 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Driver chromedriver 146.0.7680.165 found in cache
+11:38:20.681 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.chrome.driver as /home/hirosume/.cache/selenium/chromedriver/linux64/146.0.7680.165/chromedriver
+  Given the user is on the SauceDemo login page # com.saucedemo.cucumber.LoginStepDefs.userOnLoginPage()
+  Then the page title should be "Swag Labs"     # com.saucedemo.cucumber.LoginStepDefs.pageTitleIs(java.lang.String)
+]]></system-out>
+    <system-err><![CDATA[Apr 03, 2026 11:38:20 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Apr 03, 2026 11:38:20 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.153. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Login button is visible on the page&quot;, &quot;SauceDemo Login Page&quot;](26)" classname="com.saucedemo.cucumber.CucumberRunner" time="2.073">
+    <system-out><![CDATA[
+Scenario: Login button is visible on the page   # src/test/resources/features/login.feature:170
+11:38:22.517 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Using WebDriverManager 5.9.2
+11:38:22.519 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome=146 in cache (valid until 12:36:20 03/04/2026 ICT)
+11:38:22.519 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome146=146.0.7680.165 in cache (valid until 08:39:09 04/04/2026 ICT)
+11:38:22.519 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+11:38:22.520 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Driver chromedriver 146.0.7680.165 found in cache
+11:38:22.520 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.chrome.driver as /home/hirosume/.cache/selenium/chromedriver/linux64/146.0.7680.165/chromedriver
+  Given the user is on the SauceDemo login page # com.saucedemo.cucumber.LoginStepDefs.userOnLoginPage()
+  Then the Login button should be visible       # com.saucedemo.cucumber.LoginStepDefs.loginButtonVisible()
+]]></system-out>
+    <system-err><![CDATA[Apr 03, 2026 11:38:22 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Apr 03, 2026 11:38:22 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.153. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Credentials section is visible on the page&quot;, &quot;SauceDemo Login Page&quot;](27)" classname="com.saucedemo.cucumber.CucumberRunner" time="1.639">
+    <system-out><![CDATA[
+Scenario: Credentials section is visible on the page # src/test/resources/features/login.feature:173
+11:38:24.590 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Using WebDriverManager 5.9.2
+11:38:24.592 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome=146 in cache (valid until 12:36:20 03/04/2026 ICT)
+11:38:24.592 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome146=146.0.7680.165 in cache (valid until 08:39:09 04/04/2026 ICT)
+11:38:24.592 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+11:38:24.593 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Driver chromedriver 146.0.7680.165 found in cache
+11:38:24.593 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.chrome.driver as /home/hirosume/.cache/selenium/chromedriver/linux64/146.0.7680.165/chromedriver
+  Given the user is on the SauceDemo login page      # com.saucedemo.cucumber.LoginStepDefs.userOnLoginPage()
+  Then the credentials section should be visible     # com.saucedemo.cucumber.LoginStepDefs.credentialsSectionVisible()
+]]></system-out>
+    <system-err><![CDATA[Apr 03, 2026 11:38:24 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Apr 03, 2026 11:38:24 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.153. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+</testsuite>
